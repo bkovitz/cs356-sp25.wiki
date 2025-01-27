@@ -8,6 +8,8 @@
 
     It would make the questions of "Who moved this file and to where?", "who deleted this file?","What has this user been doing on the share over the last week?" and "Does anyone even access these folders anymore?" much easier to answer.
 
+* [Awesome First PR Opportunities](https://github.com/MunGell/awesome-for-beginners?tab=readme-ov-file#c-2): a collection of open-source projects that need work
+
 * [Pique Plume](https://www.linkedin.com/feed/update/urn:li:activity:7287130261832507408?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7287130261832507408%2C7287231841311358978%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287287231841311358978%2Curn%3Ali%3Aactivity%3A7287130261832507408%29), a video game involving stealing feathers
 
 * [Coding Challenges](https://codingchallenges.fyi/challenges/challenge-load-balancer) by John Crickett: many projects, including making your own load balancer
