@@ -1,4 +1,4 @@
-# Project Candidates
+## Project Candidates
 
 * Specialized spreadsheet
 * Diagram editor
@@ -11,3 +11,10 @@
 * [Pique Plume](https://www.linkedin.com/feed/update/urn:li:activity:7287130261832507408?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7287130261832507408%2C7287231841311358978%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287287231841311358978%2Curn%3Ali%3Aactivity%3A7287130261832507408%29), a video game involving stealing feathers
 
 * [Coding Challenges](https://codingchallenges.fyi/challenges/challenge-load-balancer) by John Crickett: many projects, including making your own load balancer
+
+### Criteria
+
+* Doable in C++
+* Get experience with design patterns and problems
+* Large enough to fill at least a few weeks at 3 hours mob programming a week
+* Sure to be done by the end of the semester
