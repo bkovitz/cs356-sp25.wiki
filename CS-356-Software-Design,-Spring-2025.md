@@ -1,0 +1,13 @@
+# Project Candidates
+
+* Specialized spreadsheet
+* Diagram editor
+* File Server DVR
+
+    From Casey Hefner at Cal Poly Humboldt: Currently there is no really good way to track and visualize granular changes to file shares. Ive had the idea for a while of a sort of "File Server DVR" which would be fed file server system logs and could visually show users moving through shares/folders and performing the different file actions.
+
+    It would make the questions of "Who moved this file and to where?", "who deleted this file?","What has this user been doing on the share over the last week?" and "Does anyone even access these folders anymore?" much easier to answer.
+
+* [Pique Plume](https://www.linkedin.com/feed/update/urn:li:activity:7287130261832507408?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7287130261832507408%2C7287231841311358978%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287287231841311358978%2Curn%3Ali%3Aactivity%3A7287130261832507408%29), a video game involving stealing feathers
+
+* [Coding Challenges](https://codingchallenges.fyi/challenges/challenge-load-balancer) by John Crickett: many projects, including making your own load balancer
