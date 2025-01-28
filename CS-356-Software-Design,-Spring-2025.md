@@ -14,6 +14,12 @@
 
 * [Coding Challenges](https://codingchallenges.fyi/challenges/challenge-load-balancer) by John Crickett: many projects, including making your own load balancer
 
+* POS / Sales system
+
+    Would make a system which can manage a sale from start to finish from a customer (could be through a simple GUI, or just command line), could have management of items which would mean having to design the system to handle new items, and to calculate a price at checkout. If the system was for a restaurant, it could require having a state machine for different tables (i.e. waiting, ordering, eating, checkout, empty, etc.).
+
+    It could be as complex or as simple as we want, but would have enough nooks and crannies for learning how to properly design a complex software.
+
 ### Criteria
 
 * Doable in C++
