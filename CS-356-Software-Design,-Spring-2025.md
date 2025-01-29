@@ -20,6 +20,12 @@
 
     It could be as complex or as simple as we want, but would have enough nooks and crannies for learning how to properly design a complex software.
 
+* [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
+
+* Convert a certain data-compression program to run on Mac and Linux. (Tommie, which program was it?)
+
+* A [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)) compiler
+
 ### Criteria
 
 * Doable in C++
