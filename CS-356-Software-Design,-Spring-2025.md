@@ -26,6 +26,8 @@
 
 * A [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)) compiler
 
+* A [personal networked Wikipedia](https://gist.github.com/z3t0/d6f2b4cb6993ce8aaf081a8852498ef7): make web pages easily, essentially note files. Sync'ing among edits from different sources (git-like merge).
+
 ### Criteria
 
 * Doable in C++
