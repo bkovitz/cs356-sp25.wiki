@@ -1,3 +1,11 @@
-Welcome to the cs356-sp25 wiki!
+==== The wiki for CS 356, Software Design, Spring 2025 at Cal Poly Humboldt ====
 
-[[CS-356-Software-Design,-Spring-2025|Project Candidates]]
+[[Participants|We]]'re spending the semester designing and implementing a piece of software by [https://en.m.wikipedia.org/wiki/Team_programming#Mob_programming| mob programming]  and reading classic writings on software design.
+
+* [[The Plan]] (continuously updated)
+
+Old stuff:
+
+* Whiteboard from [[Diagram Editor Brainstorming]]
+
+* [[CS-356-Software-Design,-Spring-2025|Project Candidates]]
