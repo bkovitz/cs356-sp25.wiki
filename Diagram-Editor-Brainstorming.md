@@ -1,3 +1,5 @@
+Whiteboard from Thu 2/6/2025
+
 Initial ideas:
 
 * Little blocks in a canvas
