@@ -1,6 +1,6 @@
 ==== The wiki for CS 356, Software Design, Spring 2025 at Cal Poly Humboldt ====
 
-[[Participants|We]]'re spending the semester designing and implementing a piece of software by [https://en.m.wikipedia.org/wiki/Team_programming#Mob_programming| mob programming]  and reading classic writings on software design.
+[[Participants|We]]'re spending the semester designing and implementing a piece of software in C++ by [https://en.m.wikipedia.org/wiki/Team_programming#Mob_programming| mob programming]  and reading classic writings on software design.
 
 * [[The Plan]] (continuously updated)
 
