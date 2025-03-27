@@ -3,4 +3,4 @@
 * Replace Parameter with Query: Thomas
 * Extract Function: Dylan
 * Remove Flag Argument: Andrew
-* Slide Statements: Hunter
+* Remove Dead Code: Hunter
