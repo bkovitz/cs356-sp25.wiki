@@ -3,4 +3,4 @@
 * Replace Parameter with Query: Thomas
 * Extract Function: Dylan
 * Remove Flag Argument: Andrew
-* Remove Dead Code: Hunter
+* Move Statements into Function: Hunter
