@@ -3,4 +3,4 @@
 * Replace Parameter with Query: Thomas
 * Extract Function: Dylan
 * Remove Flag Argument: Andrew
-* Move Statements into Function: Hunter
+* Extract Variables: Hunter
