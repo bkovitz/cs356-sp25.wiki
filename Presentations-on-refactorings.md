@@ -7,4 +7,5 @@ Thu Mar 27, 2025  (done)
 * Extract Variables: Hunter
 
 Tue Apr 1, 2025
-* 
+* Combine Functions Into Class: Hunter
+
