@@ -10,4 +10,4 @@ Tue Apr 1, 2025
 * Combine Functions Into Class: Hunter
 * Encapsulate Variable: Dylan
 * Inline Function: Luca Mason
-* Replace Type Code with Subclasses
+* Replace Type Code with Subclasses: Thomas
