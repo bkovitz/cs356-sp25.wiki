@@ -9,3 +9,4 @@ Thu Mar 27, 2025  (done)
 Tue Apr 1, 2025
 * Combine Functions Into Class: Hunter
 * Encapsulate Variable: Dylan
+* Inline Function: Luca Mason
