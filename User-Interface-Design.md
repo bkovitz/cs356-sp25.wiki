@@ -31,4 +31,14 @@ _escape_ exits edge mode, and returns to normal mode.
 
 - NOTE: Typing in the same node twice makes an edge loop back to itself
 
+## Previous bugs
+- Was: Not capturing text input in edge mode
+<br> Should be: Capturing text in edge mode
+
+- Was: Status bar was in the middle of the screen
+<br> Should be: Status bar should always be flush to the top of the window
+
+- Was: Cursor only appearing in node mode
+<br> Should be: Cursor should always be visible
+
 
