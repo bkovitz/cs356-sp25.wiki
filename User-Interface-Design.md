@@ -41,3 +41,9 @@ _escape_ exits edge mode, and returns to normal mode.
 
 - Was: Cursor only appearing in node mode
 <br> Should be: Cursor should always be visible
+
+- Was: Trying to initialize class members cursorX and cursorY, but these don't exist.
+<br> Should: initialize member called `cursor` with two arguments.
+
+- Was: Trying to create a QPolygonF without calling its constructor.
+<br> Should: Create an empty QPolygonF and "stream in" each point with << operator. 
