@@ -1,14 +1,22 @@
 # Diagram editor for graphs.
 
+At the top of the window there is a status bar. It shows the current mode, the current node selected, if any, and when creating an edge, the second node selected.
+
+A node is displayed as its label and nothing else. (No circle around it)
+
+A cursor is on screen on startup, centered in screen. This cursor can be moved with arrow keys to navigate the grid. Each arrow key will move in that direction along one grid unit. The cursor will point to a grid intersection. The cursor's shape is a triangle pointing up and to the left.
+
+Each grid square is 100 px by 100 px. When visible, the grid is shown as light-gray dotted lines.
+
 ### In normal mode:
 _n_ enters node mode.
 
 _e_ enters edge mode.
 
-Cursor arrow keys navigate the grid snap points.
+_g_ toggles visibility of the grid.
 
 ### In node mode:
-Typing text creates a node at the current grid cursor position. The label of the node is the text typed until the user hits _enter_.
+Typing text creates a node at the current grid cursor position. The label of the node is the text typed until the user hits _enter_. Upon the user's typing the first character of the node label, the node appears, and the label is updated as the user enters more characters. If the user hits _Esc_, creation of the node is canceled. If the user hits _Enter_, the node is complete.
 
 While not entering a node label, cursor arrow keys navigate the grid snap points.
 
