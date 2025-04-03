@@ -1,4 +1,5 @@
 # Diagram editor for graphs.
+_Using QT and C++, all in a single main.cpp file_
 
 At the top of the window there is a status bar. It shows the current mode, the current node selected, if any, and when creating an edge, the second node selected.
 
@@ -40,5 +41,3 @@ _escape_ exits edge mode, and returns to normal mode.
 
 - Was: Cursor only appearing in node mode
 <br> Should be: Cursor should always be visible
-
-
