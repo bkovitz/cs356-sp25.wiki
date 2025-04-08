@@ -1,29 +1,31 @@
 ## Ideas to Implement:
 
-(?) Means maybe implement
+_(?) Means maybe implement_
 
-1. - [ ] (?) Remove circle (node should be a character not a character in a circle)
+- [ ] (?) Remove circle (node should be a character not a character in a circle)
 
-2. - [ ] Show current state in UI
+- [X] Show current state in UI
 
-3. - [ ] Show typing while in a new node
+- [ ] Show typing while in a new node
 
-4. - [ ] (?) Clear text input on hitting _esc_
+- [ ] (?) Clear text input on hitting _esc_
 
-5. - [ ] Grid toggleable
+- [ ] Grid toggleable (Implement this next time!!!)
 
-6. - [ ] Draw the cursor
+- [ ] Draw the cursor
 
-7. - [ ] Add mouse dragging
+- [ ] Add mouse dragging
 
-8. - [ ] Comment out outdated features
+- [X] Comment out outdated features
 
-9. - [ ] Mouse click moves cursor to the location of the click
+- [ ] Mouse click moves cursor to the location of the click
 
-10. - [ ] _n_ activates node mode 
+- [X] _n_ activates node mode:
 > - [ ] Typing node label creates a node
 
-11. - [ ] _esc_ takes user back to normal mode
+- [X] _esc_ takes user back to normal mode
+
+- [X] _e_ activates edge mode:
 > - [ ] Select node by typing the prefix of its label
 > - [ ] Show node selection
 > - [ ] Tab to more selection among nodes
