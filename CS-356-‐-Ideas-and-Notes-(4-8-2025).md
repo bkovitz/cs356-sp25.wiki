@@ -33,3 +33,4 @@
 
 - [X] Arrow keys (cursor keys) move the cursor
 
+- [ ] Double check delete node
