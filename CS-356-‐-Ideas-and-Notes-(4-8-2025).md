@@ -36,3 +36,8 @@ _(?) Means maybe implement_
 - [X] Arrow keys (cursor keys) move the cursor
 
 - [ ] Double check delete node
+
+- [ ] Resize status bar
+> - [ ] Align status bar
+
+- [ ] Window scrolling with keys
