@@ -10,7 +10,7 @@ _(?) Means maybe implement_
 
 - [ ] (?) Clear text input on hitting _esc_
 
-- [ ] Grid toggleable (Implement this next time!!!)
+- [X] Grid toggleable (Implement this next time!!!)
 
 - [ ] Draw the cursor
 
