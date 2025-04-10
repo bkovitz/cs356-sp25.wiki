@@ -37,7 +37,7 @@ _(?) Means maybe implement_
 
 - [ ] Double check delete node
 
-- [ ] Resize status bar
+- [ ] Resize status bar w/ the window (canvas)
 > - [ ] Align status bar
 
 - [ ] Window scrolling with keys
