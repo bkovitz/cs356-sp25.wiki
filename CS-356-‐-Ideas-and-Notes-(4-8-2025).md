@@ -41,3 +41,6 @@ _(?) Means maybe implement_
 > - [ ] Align status bar
 
 - [ ] Window scrolling with keys
+
+## Down the road ideas:
+- [ ] Make grid lines always render 1 pixel wide. Scaling for large screens?
