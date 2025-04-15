@@ -1,6 +1,6 @@
 ## Ideas to Implement:
 
-_(?) Means maybe implement_
+**(?) Means maybe implement**
 
 - [ ] (?) Remove circle (node should be a character not a character in a circle)
 
@@ -21,12 +21,17 @@ _(?) Means maybe implement_
 - [ ] Mouse click moves cursor to the location of the click
 
 - [ ] Implement Node Class:
-> - [ ] Typing node label creates a node
+> - [ ] Typing node label creates a node (Handle general text interaction)
 > - [X] _n_ activates node mode
+> - [ ] Thoughtfully choose how label creation will function (Overlap Issues, User Interface Design, etc)
+> - [ ] _backspace_ to delete characters (?)
+> - [ ] Handling _enter_ key to confirm the node (rather than make a newline character) (?)
+> - [ ] Drag node with mouse cursor and grid snapping
 
 - [X] _esc_ takes user back to normal mode
 
-- [X] _e_ activates edge mode:
+- [ ] Implement Edge (Class?):
+> - [X] _e_ activates edge mode
 > - [ ] Select node by typing the prefix of its label
 > - [ ] Show node selection
 > - [ ] Tab to more selection among nodes
