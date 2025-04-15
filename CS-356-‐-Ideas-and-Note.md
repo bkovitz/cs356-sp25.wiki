@@ -20,9 +20,9 @@ _(?) Means maybe implement_
 
 - [ ] Mouse click moves cursor to the location of the click
 
-- [X] _n_ activates node mode:
+- [ ] Implement Node Class:
 > - [ ] Typing node label creates a node
-> - [ ] Implement Node Class
+> - [X] _n_ activates node mode
 
 - [X] _esc_ takes user back to normal mode
 
