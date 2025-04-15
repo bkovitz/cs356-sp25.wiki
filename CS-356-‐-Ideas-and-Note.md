@@ -22,6 +22,7 @@ _(?) Means maybe implement_
 
 - [X] _n_ activates node mode:
 > - [ ] Typing node label creates a node
+> - [ ] Implement Node Class
 
 - [X] _esc_ takes user back to normal mode
 
