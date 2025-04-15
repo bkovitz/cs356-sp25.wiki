@@ -2,7 +2,7 @@ Upcoming tasks as of 4/10/2025:
 
 Node mode:
 * Show typing while in a new node
-** Finish creating the node
+  * Finish creating the node
 * Appropriate status-bar info while typing in the node
 * Edit an existing node label
 
@@ -20,5 +20,5 @@ Mouse:
 
 Other:
 * Resize status bar when window is resized
-** Align status bar
+  * Align status bar
 * Window scrolling with keys
