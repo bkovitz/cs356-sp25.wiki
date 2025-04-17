@@ -18,7 +18,7 @@
 - [X] _esc_ takes user back to normal mode
 
 - [ ] Implement Edge (Class?):
-> - [ ] ctrl + _e_ activates edge mode
+> - [ ] ctrl + _e_ activates edge mode (ABANDONING MODES)
 > - [ ] Select node by typing the prefix of its label
 > - [ ] Show node selection
 > - [ ] Tab to more selection among nodes
