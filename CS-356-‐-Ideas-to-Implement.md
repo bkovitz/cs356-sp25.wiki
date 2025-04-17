@@ -1,20 +1,19 @@
 ## Ideas to Implement:
 
-- [X] Show current state in UI
+- [ ] Comment out/Remove old code
 
-- [ ] Show typing while in a new node
-
-- [X] Grid toggleable (Implement this next time!!!)
-
-- [X] Draw the cursor
-
-- [X] Comment out outdated features
+- [ ] Implement _ctrl_ key combos
 
 - [ ] Implement Node Class:
-> - [ ] Typing node label creates a node (Handle general text interaction)
-> - [ ] _ctrl + n_ activates node mode
-> - [ ] Thoughtfully choose how label creation will function (Overlap Issues, User Interface Design, etc)
-> - [ ] Don't ever allow multiple nodes to have the same coordinates
+> - [X] _ctrl + n_ creates a node
+> - [X] After creating the node, users can fill the node
+> - [X] _ctrl + n_ on an existing node edits the node
+> - [ ] Deal with overlap issues
+> - [X] Don't ever allow multiple nodes to have the same coordinates
+> - [X] Center node on graph vertex; centerText()
+> - [ ] Allow multi-line nodes
+> - [X] _delete_key _ delete's the node
+> - [ ] Cursor double click?
 
 - [X] _esc_ takes user back to normal mode
 
@@ -27,6 +26,14 @@
 > - [ ] Create edge
 > - [ ] Delete edge
 
+- [X] Show current state in UI
+
+- [ ] Show typing while in a new node
+
+- [X] Grid toggleable (Implement this next time!!!)
+
+- [X] Draw the cursor
+
 - [X] Arrow keys (cursor keys) move the cursor
 
 - [ ] Double check delete node
@@ -38,7 +45,7 @@
 
 ## Maybe Ideas?
 
-- [ ] Remove circle (node should be a character not a character in a circle)
+- [ ] Remove status bar? 
 
 - [ ] Clear text input on hitting _esc_
 
