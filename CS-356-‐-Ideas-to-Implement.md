@@ -4,6 +4,10 @@
 
 - [ ] Implement _ctrl_ key combos
 
+- [ ] Implement Node Selection
+
+- [ ] _ctrl + z_ Command for undoing
+
 - [ ] Implement Node Class:
 > - [X] _ctrl + n_ creates a node
 > - [X] After creating the node, users can fill the node
