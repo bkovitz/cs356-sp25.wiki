@@ -28,15 +28,11 @@
 
 - [X] Show current state in UI
 
-- [ ] Show typing while in a new node
-
 - [X] Grid toggleable (Implement this next time!!!)
 
 - [X] Draw the cursor
 
 - [X] Arrow keys (cursor keys) move the cursor
-
-- [ ] Double check delete node
 
 - [ ] Resize status bar w/ the window (canvas)
 > - [ ] Align status bar
