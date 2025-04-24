@@ -17,7 +17,6 @@
 > - [X] Center node on graph vertex; centerText()
 > - [ ] Allow multi-line nodes
 > - [X] _delete_key _ delete's the node
-> - [ ] Cursor double click?
 
 - [X] _esc_ takes user back to normal mode
 
@@ -52,5 +51,6 @@
 - [ ] Node Class Musings:
 > - [ ] _backspace_ to delete characters
 > - [ ] Handling _enter_ key to confirm the node (rather than make a newline character)
+> - [ ] Cursor double click?
 
 - [ ] Make grid lines always render 1 pixel wide. Scaling for large screens?
